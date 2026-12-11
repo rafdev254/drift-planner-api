@@ -1,0 +1,20 @@
+# Binaries
+/bin/
+/tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Env
+.env
+
+# Test / coverage
+*.test
+*.out
+coverage.txt
+
+# IDE
+.vscode/
+.idea/
